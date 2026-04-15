@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_toggle_view"
+        android:icon="@android:drawable/ic_dialog_dialer"
+        android:title="Toggle View"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_cart"
+        android:title="Cart"
+        app:actionLayout="@layout/layout_cart_badge"
+        app:showAsAction="always" />
+</menu>
